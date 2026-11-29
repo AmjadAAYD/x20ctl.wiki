@@ -20,7 +20,7 @@ Native BLE configuration for EasySMX X20 and X20 Pro uses 20-byte GATT packets:
 Other verified native transports in X20CTL:
 - **X20 Pro `160x80` Screen:** USB serial (`VID_EEEF&PID_268A`) in White Flash Mode (`Controller off -> hold M -> plug USB`) with CRC verification.
 - **EasySMX X10:** Bidirectional KRLY Bluetooth LE GATT (`0x3A` macros, `0x37` turbo, `0x45` motor test, `0x78`/`0x41` calibration, `0x05` reset, `0x77`/`0x50`/`0x79` read-back).
-- **EasySMX D10:** Direct USB (`WinUSB`) over wired (`045E:028E`, `EP81`/`EP83`/`EP02`) and 2.4 GHz receiver (`2345:E062`, `C0/5A` + `C0/5C`).
+- **EasySMX D10:** Direct USB (`WinUSB`) protocol based on [Murphy605/PadLab](https://github.com/Murphy605/PadLab) (GPL-3.0) over wired (`045E:028E`, `EP81`/`EP83`/`EP02`) and 2.4 GHz receiver (`2345:E062`, `C0/5A` + `C0/5C`, which requires PadLab's modified receiver firmware).
 
 Full technical documentation lives in the main repository:
 - [Protocol Reference (`docs/01-protocol.md`)](https://github.com/AmjadAAYD/x20ctl/blob/main/docs/01-protocol.md)

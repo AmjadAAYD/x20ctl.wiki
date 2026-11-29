@@ -1,6 +1,9 @@
 # EasySMX D10 USB & Motion Guide
 
-Introduced in **V0.027**, **D10 Motion** brings native Direct USB (`WinUSB`) support and a full 6-axis IMU motion DSP stack to the **EasySMX D10** over both wired USB and the 2.4 GHz wireless receiver, with zero firmware modification.
+Introduced in **V0.027**, **D10 Motion** brings Direct USB (`WinUSB`) support and a 6-axis IMU motion DSP stack to the **EasySMX D10**, built on the open-source protocol work from **[Murphy605/PadLab](https://github.com/Murphy605/PadLab)** (GPL-3.0).
+
+> [!IMPORTANT]
+> **2.4 GHz Wireless Motion Requirement:** Wireless 6-axis motion over the 2.4 GHz receiver (`C0/5A` and `C0/5C` vendor requests) requires **[PadLab's](https://github.com/Murphy605/PadLab) modified receiver firmware**. X20CTL itself does not flash controller or receiver firmware.
 
 > [!NOTE]
 > **RGB Note:** Native RGB LED control is **not** supported on the EasySMX D10 (`D10Wire` covers input reports, 6-axis IMU + extra buttons, and rumble output). Native RGB Studio is exclusive to the EasySMX X20 Pro.
